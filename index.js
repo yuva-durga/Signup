@@ -7,4 +7,17 @@ function signup(userName) {
     return "Signup Sucessfull, Please Login";
   }
 }
-module.exports = { signup };
+
+
+function login(userName, password) {
+  const users = ["alice", "bob", "charlie"];
+  if (!users.includes(userName)) {
+    return "User Not Found, Please Signup";
+  }
+  if (password === "Emp@123") {
+    return "Login Sucessfull...";
+  } else {
+    return "Wrong Password....";
+  }
+
+module.exports = { signup,login };
